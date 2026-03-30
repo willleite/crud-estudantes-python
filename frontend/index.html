@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Gestão de Estudantes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>📚 Gestão de Estudantes</h1>
+
+    <h2 id="form-title">Novo Estudante</h2>
+
+    <form id="form">
+        <input type="hidden" id="id">
+        <input type="text" id="nome" placeholder="Nome" required>
+        <input type="number" id="idade" placeholder="Idade" required>
+        <input type="text" id="curso" placeholder="Curso" required>
+
+        <button type="submit">Salvar</button>
+        <button type="button" onclick="cancelEdit()">Cancelar</button>
+    </form>
+
+    <p id="msg"></p>
+
+    <table>
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Nome</th>
+                <th>Idade</th>
+                <th>Curso</th>
+                <th>Ações</th>
+            </tr>
+        </thead>
+        <tbody id="lista"></tbody>
+    </table>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
